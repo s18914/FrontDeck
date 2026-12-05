@@ -29,6 +29,13 @@
       "when": 1794856576967,
       "tag": "0003_add_session",
       "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1796484616987,
+      "tag": "0004_add_mastered_at",
+      "breakpoints": true
     }
   ]
 }
