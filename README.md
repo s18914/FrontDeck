@@ -65,6 +65,7 @@ Significant decisions are recorded as ADRs in [docs/decisions](docs/decisions):
 2. [Database migrations on Vercel](docs/decisions/0002-database-migrations-on-vercel.md)
 3. [Caching strategy](docs/decisions/0003-caching-strategy.md)
 4. [Authentication](docs/decisions/0004-authentication.md)
+5. [Study scheduling](docs/decisions/0005-study-scheduling.md)
 
 ## License
 
