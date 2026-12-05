@@ -1,0 +1,1 @@
+ALTER TABLE "repeat" ADD COLUMN "mastered_at" timestamp with time zone;

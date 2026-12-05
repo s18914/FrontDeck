@@ -95,6 +95,7 @@ export const repeatTable = pgTable(
     dueDate: timestamp({ withTimezone: true }),
     lastReviewedAt: timestamp({ withTimezone: true }),
     isBookmarked: boolean().notNull().default(false),
+    masteredAt: timestamp({ withTimezone: true }),
   },
   (t) => [
     unique('repeat_user_question_unique').on(t.userId, t.questionId),
